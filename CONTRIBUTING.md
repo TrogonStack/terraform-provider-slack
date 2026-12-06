@@ -45,7 +45,7 @@ On a not-found error, `Read` should call `resp.State.RemoveResource(ctx)` and re
 
 ## Commits
 
-Commits follow [Conventional Commits](https://www.conventionalcommits.org) and require a [DCO](https://developercertificate.org) sign-off:
+Commits follow [Conventional Commits](https://www.conventionalcommits.org) and require a [DCO](https://developercertificate.org) sign-off, except release commits that the release GitHub App creates:
 
 ```bash
 git commit -s -m "fix(usergroup): keep unmanaged members on update"
